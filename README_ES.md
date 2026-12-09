@@ -4,13 +4,13 @@
 
 [![English Version](https://img.shields.io/badge/EN-English_Version-161616?style=for-the-badge&labelColor=FF2A2A)](README.md)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&pause=1100&color=FF2A2A&center=true&vCenter=true&width=720&lines=Sistemas+Concurrentes+%7C+Bases+de+Datos+%7C+Algoritmia;Java+%7C+C+%7C+Python+%7C+SQL+%7C+PostgreSQL;Fortinet+NSE+1-3+%C2%B7+en+curso;Buscando+pr%C3%A1cticas+%C2%B7+Verano+2027)](https://danix29.github.io)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&pause=1100&color=FF2A2A&center=true&vCenter=true&width=720&lines=Sistemas+Concurrentes+%7C+Bases+de+Datos+%7C+Algoritmia;Java+%7C+C+%7C+Python+%7C+SQL+%7C+PostgreSQL;Fortinet+NSE+1-3+%C2%B7+en+curso;Buscando+pr%C3%A1cticas+%C2%B7+Listo+para+trabajar)](https://danix29.github.io)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-danieldnb-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danieldnb/)
 [![Email](https://img.shields.io/badge/Email-dani.del.nogal%40gmail.com-161616?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FF2A2A)](mailto:dani.del.nogal@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-danix29.github.io-FF2A2A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161616)](https://danix29.github.io)
 [![CV](https://img.shields.io/badge/CV-Harvard_EN%2FES-161616?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=FF2A2A)](https://github.com/Danix29/Resume)
-![Open](https://img.shields.io/badge/Buscando_prácticas-Verano_2027-FF2A2A?style=for-the-badge&labelColor=161616)
+![Open](https://img.shields.io/badge/Buscando_prácticas-FF2A2A?style=for-the-badge&labelColor=161616)
 
 </div>
 
