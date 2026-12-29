@@ -4,14 +4,14 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,100:FF2A2A&height=230&section=header&text=Daniel%20Del%20Nogal%20Buchanan&fontSize=36&fontColor=EAEAEA&fontAlignY=36&desc=Computer%20Engineering%20%C2%B7%20UAH%20%C2%B7%20Android%20%C2%B7%20Full-Stack%20TS%20%C2%B7%20Systems%20%26%20PQC&descAlignY=56&descColor=EAEAEA&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,100:FF2A2A&height=230&section=header&text=Daniel%20Del%20Nogal%20Buchanan&fontSize=36&fontColor=EAEAEA&fontAlignY=36&desc=Computer%20Engineering%20%C2%B7%20UAH%20%C2%B7%20Android%20%C2%B7%20Full-Stack%20TS%20%C2%B7%20Systems%20%C2%B7%20PQC&descAlignY=56&descColor=EAEAEA" width="100%"/>
 
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&pause=1100&color=FF2A2A&center=true&vCenter=true&width=760&lines=Offline-First+Android%2FKotlin+%26+Full-Stack+TypeScript;Local+AI+Robotics+(ONNX+%2B+3D+CAD)+%7C+Flutter+%26+Supabase;PostgreSQL+Internals+%7C+Java+RMI+%7C+POSIX+C+%7C+PQC+TLS+1.3;Open+to+Summer+2027+internships+%C2%B7+Ready+to+ship)](https://danix29.github.io)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-danieldnb-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danieldnb/)
-[![Email](https://img.shields.io/badge/Email-dani.del.nogal%40gmail.com-161616?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FF2A2A)](mailto:dani.del.nogal@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-161616?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FF2A2A)](mailto:dani.del.nogal@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-danix29.github.io-FF2A2A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161616)](https://danix29.github.io)
 [![Resume](https://img.shields.io/badge/Resume-Harvard_EN%2FES-161616?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=FF2A2A)](https://github.com/Danix29/Resume)
 
@@ -361,7 +361,7 @@ Looking for a **Summer 2027 internship** in software engineering, mobile/full-st
 
 <div align="center">
 
-![Views](https://komarev.com/ghpvc/?username=Danix29&color=ff2a2a&style=flat-square&label=Profile+views)
+![Views](https://hits.sh/github.com/Danix29.svg?style=flat-square&label=Profile%20views&color=FF2A2A&labelColor=161616)
 
 <img src="https://danieldelnogal.goatcounter.com/count?p=/github-profile" alt="" style="display:none" width="0" height="0"/>
 
