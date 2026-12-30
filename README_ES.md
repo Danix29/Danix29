@@ -204,14 +204,14 @@ Apps completas, robótica con IA local e investigación en criptografía post-cu
 
 | Asignatura | Repositorio | Stack | Claves |
 |---|---|---|---|
-| Programación Avanzada | [programacion-avanzada](https://github.com/Danix29/programacion-avanzada) | `Java` `RMI` `Swing` | *Batalla de Hawkins*: simulación concurrente distribuida (`CyclicBarrier`, `Semaphore`, RMI) |
-| Algoritmia y Complejidad | [algoritmia](https://github.com/Danix29/algoritmia) | `Python` `CI` | Mochila 0/1 bidimensional (DP), TSP con ramificación y poda, Floyd-Warshall, Held-Karp |
-| Bases de Datos | [bases-datos](https://github.com/Danix29/bases-datos) | `Oracle` `PL/SQL` | BD relacional de Fórmula 1 (589K vueltas), triggers de auditoría, 4 roles RBAC |
-| Bases de Datos Avanzadas | [bases-datos-avanzadas](https://github.com/Danix29/bases-datos-avanzadas) | `PostgreSQL` `Python` | Almacenamiento físico (30M filas), B-Tree vs Hash, particionado, `pg_statio` (`PL1Final.sql`) |
-| Sistemas Operativos | [sistemas-operativos](https://github.com/Danix29/sistemas-operativos) | `C` `POSIX` `CI` | Minishell UNIX y simulación de carrera sincronizada con mutex |
-| Ingeniería del Software | [ingenieria-software](https://github.com/Danix29/ingenieria-software) | `Java` `UML` `JUnit` | Suite UML completa, SRS IEEE 830, pruebas de caja blanca y negra |
-| Arquitectura de Redes II | [arquitectura-redes-2](https://github.com/Danix29/arquitectura-redes-2) | `Cisco IOS` | OSPF, BGP, EIGRP, VLANs, Spanning Tree y topología Packet Tracer |
-| Procesadores del Lenguaje | [procesadores-lenguaje](https://github.com/Danix29/procesadores-lenguaje) | `ANTLR4` `Python` `C` | Construcción de compiladores, lexers, parsers y ASTs (repos en grupo privados durante evaluación) |
+| Programación Avanzada | [programacion-avanzada](https://github.com/Danix29/programacion-avanzada) | `Java` `RMI` `Swing` | *Batalla de Hawkins*: simulación Swing/RMI en vivo (`CyclicBarrier`, `Semaphore`) + demo PQC JDK 24 |
+| Algoritmia y Complejidad | [algoritmia](https://github.com/Danix29/algoritmia) | `Python` `CI` | Mochila 0/1 bidimensional (DP), TSP con poda (−72,1% nodos) y `pqc_ntt_lab` (8,5× NTT) |
+| Bases de Datos | [bases-datos](https://github.com/Danix29/bases-datos) | `PostgreSQL` `PL/pgSQL` `Python` | BD relacional de Fórmula 1 (638.980 filas), triggers JSONB, 4 roles RBAC y `psycopg2` |
+| Bases de Datos Avanzadas | [bases-datos-avanzadas](https://github.com/Danix29/bases-datos-avanzadas) | `PostgreSQL` `Python` | Almacenamiento físico (30M filas, particionado `HASH`/`LIST`) y generador masivo (40,3M filas) |
+| Sistemas Operativos | [sistemas-operativos](https://github.com/Danix29/sistemas-operativos) | `C` `POSIX` `CI` | Minishell UNIX, simulación con mutex y `lab-pqc-constant-time` (`dudect`, ML-KEM-768) |
+| Ingeniería del Software | [ingenieria-software](https://github.com/Danix29/ingenieria-software) | `Java` `UML` `JUnit 5` `CI` | 7 diagramas UML en Draw.io (SRS IEEE 830) y `AgendaDigital` (35/35 tests JUnit 5 en CI) |
+| Arquitectura de Redes II | [arquitectura-redes-2](https://github.com/Danix29/arquitectura-redes-2) | `Cisco IOS` `PQC` | Lab OSPF Área 0 de 5 routers (SPF, failover, ECMP, DR/BDR) e impacto PQC (MTU/IKEv2) |
+| Procesadores del Lenguaje | [procesadores-lenguaje](https://github.com/Danix29/procesadores-lenguaje) | `ANTLR4` `Python` `Java` `C` | Compilador C− (→ RISC-V) y procesador DSL (repos en grupo privados durante evaluación) |
 
 <details>
 <summary>📚 <b>Ver las 22 guías consolidadas en <code>uah-computer-engineering</code></b></summary>

@@ -204,14 +204,14 @@ Production-grade apps, local-AI robotics, and post-quantum cryptography research
 
 | Subject | Repository | Stack | Highlights |
 |---|---|---|---|
-| Advanced Programming | [programacion-avanzada](https://github.com/Danix29/programacion-avanzada) | `Java` `RMI` `Swing` | *Batalla de Hawkins*: distributed concurrent simulation (`CyclicBarrier`, `Semaphore`, RMI) |
-| Algorithms &amp; Complexity | [algoritmia](https://github.com/Danix29/algoritmia) | `Python` `CI` | Dual-constraint 0/1 Knapsack (DP), TSP Branch &amp; Bound, Floyd-Warshall, Held-Karp |
-| Databases | [bases-datos](https://github.com/Danix29/bases-datos) | `Oracle` `PL/SQL` | Formula 1 relational DB (589K lap records), audit triggers, 4 RBAC roles |
-| Advanced Databases | [bases-datos-avanzadas](https://github.com/Danix29/bases-datos-avanzadas) | `PostgreSQL` `Python` | Physical storage on 30M rows, B-Tree vs Hash, partitioning, `pg_statio` (`PL1Final.sql`) |
-| Operating Systems | [sistemas-operativos](https://github.com/Danix29/sistemas-operativos) | `C` `POSIX` `CI` | Custom UNIX minishell &amp; mutex-synchronized race simulation |
-| Software Engineering | [ingenieria-software](https://github.com/Danix29/ingenieria-software) | `Java` `UML` `JUnit` | Full UML design suite, IEEE 830 SRS, white/black-box testing |
-| Computer Networks II | [arquitectura-redes-2](https://github.com/Danix29/arquitectura-redes-2) | `Cisco IOS` | OSPF, BGP, EIGRP, VLANs, Spanning Tree &amp; Packet Tracer topology |
-| Language Processors | [procesadores-lenguaje](https://github.com/Danix29/procesadores-lenguaje) | `ANTLR4` `Python` `C` | Compiler construction, lexers, parsers &amp; ASTs (group repos private during grading) |
+| Advanced Programming | [programacion-avanzada](https://github.com/Danix29/programacion-avanzada) | `Java` `RMI` `Swing` | *Batalla de Hawkins*: live Swing/RMI simulation (`CyclicBarrier`, `Semaphore`) + JDK 24 PQC demo |
+| Algorithms &amp; Complexity | [algoritmia](https://github.com/Danix29/algoritmia) | `Python` `CI` | Dual-constraint 0/1 Knapsack (DP), TSP Branch &amp; Bound (−72.1% nodes), `pqc_ntt_lab` (8.5× NTT) |
+| Databases | [bases-datos](https://github.com/Danix29/bases-datos) | `PostgreSQL` `PL/pgSQL` `Python` | Formula 1 relational DB (638,980 rows), JSONB audit triggers, 4 RBAC roles, `psycopg2` |
+| Advanced Databases | [bases-datos-avanzadas](https://github.com/Danix29/bases-datos-avanzadas) | `PostgreSQL` `Python` | Physical storage on 30M rows (`PL1Final.sql`, `HASH`/`LIST` partitioning) + 40.3M-row bulk lab |
+| Operating Systems | [sistemas-operativos](https://github.com/Danix29/sistemas-operativos) | `C` `POSIX` `CI` | Custom UNIX minishell, mutex race sim &amp; `lab-pqc-constant-time` (`dudect`, ML-KEM-768) |
+| Software Engineering | [ingenieria-software](https://github.com/Danix29/ingenieria-software) | `Java` `UML` `JUnit 5` `CI` | 7 Draw.io UML models (IEEE 830 SRS) &amp; `AgendaDigital` (35/35 JUnit 5 tests in CI) |
+| Computer Networks II | [arquitectura-redes-2](https://github.com/Danix29/arquitectura-redes-2) | `Cisco IOS` `PQC` | 5-router OSPF Area 0 lab (SPF, failover, ECMP, DR/BDR) &amp; PQC MTU/IKEv2 impact analysis |
+| Language Processors | [procesadores-lenguaje](https://github.com/Danix29/procesadores-lenguaje) | `ANTLR4` `Python` `Java` `C` | Dual-track C− compiler (→ RISC-V) &amp; DSL processor (group repos private during grading) |
 
 <details>
 <summary>📚 <b>View all 22 consolidated subject guides in <code>uah-computer-engineering</code></b></summary>
